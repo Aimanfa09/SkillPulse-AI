@@ -1,0 +1,141 @@
+skill,category,year,share_now,change_1y,share_vs_peak,rise_probability,prediction,day3_label
+Robotics,Domain,2026,3.519,2.082,1.0,0.90953535,Likely to rise,Emerging
+AI Agents,Data/ML,2026,16.491,6.651999999999999,1.0,0.90916467,Likely to rise,Emerging
+Distributed Systems,Domain,2026,5.581,0.6180000000000003,1.0,0.90457714,Likely to rise,Emerging
+LLMs,Data/ML,2026,16.642,3.1899999999999995,1.0,0.9030131,Likely to rise,Emerging
+WebRTC,Backend,2026,1.006,0.527,1.0,0.8788081,Likely to rise,Stable
+NestJS,Backend,2026,1.458,0.5,1.0,0.8777561,Likely to rise,Emerging
+AI,Domain,2026,56.31,12.514000000000003,1.0,0.8671036,Likely to rise,Emerging
+Next.js,Frontend,2026,7.19,0.8340000000000005,1.0,0.8255846,Likely to rise,Emerging
+Snowflake,Database,2026,1.911,0.605,1.0,0.8063514,Likely to rise,Emerging
+GitHub Actions,Cloud/DevOps,2026,1.709,0.359,1.0,0.80319685,Likely to rise,Emerging
+Rust,Language,2026,8.396,1.3000000000000007,1.0,0.80081177,Likely to rise,Emerging
+Data Engineering,Domain,2026,7.089,0.7330000000000005,1.0,0.78847873,Likely to rise,Emerging
+PostgreSQL,Database,2026,19.407,2.6020000000000003,1.0,0.785463,Likely to rise,Stable
+CI/CD,Cloud/DevOps,2026,6.385,2.3359999999999994,1.0,0.77971923,Likely to rise,Stable
+Grafana,Cloud/DevOps,2026,1.609,0.695,1.0,0.74394524,Likely to rise,Stable
+Embedded/firmware,Domain,2026,2.363,1.144,0.9237685691946834,0.743441,Likely to rise,Declining
+Shopify,Other,2026,1.106,0.27900000000000014,1.0,0.7396964,Likely to rise,Stable
+Datadog,Cloud/DevOps,2026,1.659,0.875,1.0,0.73257774,Likely to rise,Stable
+ClickHouse,Database,2026,1.257,0.34299999999999986,1.0,0.7283142,Likely to rise,Stable
+TypeScript,Language,2026,26.043,1.445999999999998,1.0,0.7141871,Likely to rise,Stable
+Vercel,Cloud/DevOps,2026,1.659,0.43999999999999995,1.0,0.712703,Likely to rise,Emerging
+Python,Language,2026,26.647,0.8739999999999988,1.0,0.6961389,Likely to rise,Stable
+Azure,Cloud/DevOps,2026,3.117,0.46099999999999985,1.0,0.67991704,Likely to rise,Stable
+Tailwind CSS,Frontend,2026,2.715,0.45100000000000007,1.0,0.67594355,Likely to rise,Emerging
+Supabase,Database,2026,1.458,0.10799999999999987,1.0,0.6712274,Likely to rise,Emerging
+PyTorch,Data/ML,2026,2.262,0.2160000000000002,1.0,0.63717115,Likely to rise,Emerging
+Terraform,Cloud/DevOps,2026,6.134,0.25700000000000056,1.0,0.5856186,Likely to rise,Stable
+Computer Vision,Data/ML,2026,2.162,0.595,0.8933884297520661,0.5582548,Likely to rise,Stable
+Svelte,Frontend,2026,1.006,-0.08200000000000007,0.9246323529411764,0.55072725,Likely to rise,Stable
+SQL,Language,2026,4.877,0.9149999999999996,0.700014353380221,0.530976,Likely to rise,Stable
+Prometheus,Cloud/DevOps,2026,0.955,0.30199999999999994,0.9344422700587084,0.52958447,Likely to rise,Stable
+FastAPI,Backend,2026,3.519,-0.18100000000000005,0.951081081081081,0.5239866,Likely to rise,Emerging
+Flutter,Mobile,2026,0.855,0.33299999999999996,0.6872990353697749,0.5029434,Likely to rise,Stable
+AWS,Cloud/DevOps,2026,17.647,0.40700000000000003,0.8084199917540885,0.5016311,Likely to rise,Stable
+WebAssembly,Other,2026,0.704,-0.123,0.6888454011741683,0.49603403,Not likely to rise,Stable
+C,Language,2026,2.112,0.6320000000000001,0.4755685656383698,0.48232284,Not likely to rise,Stable
+Node.js,Backend,2026,10.156,0.2740000000000009,0.6948074160224397,0.46254092,Not likely to rise,Stable
+dbt,Data/ML,2026,1.056,0.09800000000000009,1.0,0.45318997,Not likely to rise,Stable
+C++,Language,2026,4.776,0.4660000000000002,0.6462787550744249,0.44331208,Not likely to rise,Stable
+Redis,Database,2026,3.72,0.847,0.48652890400209264,0.39541295,Not likely to rise,Declining
+Spring,Backend,2026,0.855,0.507,0.6801909307875895,0.39435318,Not likely to rise,Stable
+SQL Server,Database,2026,0.654,0.30600000000000005,0.4522821576763486,0.38404182,Not likely to rise,Stable
+C#,Language,2026,2.011,0.139,0.42310119924258366,0.36270872,Not likely to rise,Declining
+Kubernetes,Cloud/DevOps,2026,9.402,0.12899999999999956,0.8390896921017402,0.36230853,Not likely to rise,Stable
+R,Language,2026,0.251,0.164,0.18957703927492447,0.35684422,Not likely to rise,Declining
+WordPress,Other,2026,0.0,-0.261,0.0,0.35230285,Not likely to rise,Stable
+.NET,Backend,2026,1.709,0.272,0.3642369991474851,0.35199735,Not likely to rise,Declining
+Haml,Language,2026,0.0,0.0,0.0,0.3495731,Not likely to rise,Declining
+Vagrant,Cloud/DevOps,2026,0.0,-0.044,0.0,0.3495731,Not likely to rise,Declining
+Sinatra,Backend,2026,0.0,0.0,0.0,0.3495731,Not likely to rise,Declining
+CouchDB,Database,2026,0.0,-0.044,0.0,0.3495731,Not likely to rise,Declining
+Knockout.js,Frontend,2026,0.0,0.0,0.0,0.3495731,Not likely to rise,Declining
+Java,Language,2026,3.369,0.23400000000000043,0.21444939528962445,0.34684753,Not likely to rise,Declining
+WebGL/OpenGL,Frontend,2026,0.654,-0.04299999999999993,0.5073700543056634,0.3426494,Not likely to rise,Stable
+Scala,Language,2026,0.804,0.32500000000000007,0.14899925871015568,0.3423155,Not likely to rise,Declining
+GraphQL,Backend,2026,3.017,0.36099999999999977,0.45368421052631575,0.3422807,Not likely to rise,Declining
+React,Frontend,2026,22.524,-0.593,0.7325116263943543,0.34197396,Not likely to rise,Stable
+Linux,Cloud/DevOps,2026,4.625,0.40200000000000014,0.3605956650553563,0.334261,Not likely to rise,Stable
+AJAX,Frontend,2026,0.0,0.0,0.0,0.3319807,Not likely to rise,Declining
+Memcached,Database,2026,0.0,0.0,0.0,0.3319807,Not likely to rise,Declining
+Solr/Lucene,Database,2026,0.0,-0.044,0.0,0.3319807,Not likely to rise,Declining
+HBase,Database,2026,0.0,0.0,0.0,0.3319807,Not likely to rise,Declining
+Gulp/Grunt,Frontend,2026,0.0,0.0,0.0,0.3319807,Not likely to rise,Declining
+Perl,Language,2026,0.0,0.0,0.0,0.33035186,Not likely to rise,Declining
+Backbone.js,Frontend,2026,0.0,-0.044,0.0,0.32487816,Not likely to rise,Declining
+CoffeeScript,Language,2026,0.0,-0.044,0.0,0.32487816,Not likely to rise,Declining
+iOS,Mobile,2026,3.067,0.2370000000000001,0.17810685249709643,0.32449043,Not likely to rise,Declining
+TDD,Testing,2026,0.352,0.178,0.09565217391304347,0.32138485,Not likely to rise,Declining
+Docker,Cloud/DevOps,2026,6.335,0.2839999999999998,0.5714414576943893,0.32069716,Not likely to rise,Stable
+Figma,Other,2026,1.156,-0.41100000000000003,0.7377153797064454,0.31966537,Not likely to rise,Stable
+Data Science,Domain,2026,2.061,0.14500000000000002,0.3257467994310099,0.31376794,Not likely to rise,Declining
+Android,Mobile,2026,2.765,0.15300000000000002,0.17274771960514806,0.31310037,Not likely to rise,Declining
+Mesos,Cloud/DevOps,2026,0.0,0.0,0.0,0.30574283,Not likely to rise,Declining
+MongoDB,Database,2026,2.564,0.5180000000000002,0.3088412430739581,0.3007023,Not likely to rise,Stable
+Laravel,Backend,2026,0.704,0.050999999999999934,0.5723577235772358,0.30058807,Not likely to rise,Stable
+Machine Learning,Data/ML,2026,14.279,-1.6110000000000007,0.8774657407976403,0.28851518,Not likely to rise,Stable
+Google Cloud,Cloud/DevOps,2026,6.033,-0.8459999999999992,0.8770170082860882,0.2855636,Not likely to rise,Stable
+Git,Cloud/DevOps,2026,1.961,0.30700000000000016,0.24073164743432357,0.28240138,Not likely to rise,Declining
+React Native,Mobile,2026,3.469,-0.014000000000000234,0.609237794169301,0.28143108,Not likely to rise,Stable
+Angular,Frontend,2026,1.156,0.19799999999999995,0.08347775852108606,0.28015885,Not likely to rise,Declining
+BigQuery,Database,2026,0.804,-0.546,0.5955555555555555,0.2756095,Not likely to rise,Stable
+jQuery,Frontend,2026,0.05,-0.081,0.004965243296921549,0.27199426,Not likely to rise,Declining
+DynamoDB,Database,2026,0.704,-0.29699999999999993,0.6841593780369291,0.27064314,Not likely to rise,Stable
+TensorFlow,Data/ML,2026,0.654,0.262,0.41209829867674863,0.26748538,Not likely to rise,Stable
+Sass,Language,2026,0.251,-0.010000000000000009,0.055752998667258996,0.26294225,Not likely to rise,Declining
+Serverless,Cloud/DevOps,2026,1.408,-0.20300000000000007,0.5502149277061351,0.26270908,Not likely to rise,Stable
+Haskell,Language,2026,0.201,-0.10399999999999998,0.15715402658326819,0.25842282,Not likely to rise,Declining
+Elasticsearch,Database,2026,1.307,0.21899999999999986,0.26150460184073626,0.2550115,Not likely to rise,Declining
+Clojure,Language,2026,0.251,-0.271,0.08673116793365583,0.25400302,Not likely to rise,Declining
+Go,Language,2026,7.34,-1.0190000000000001,0.6662430788780975,0.2528212,Not likely to rise,Stable
+Ember.js,Frontend,2026,0.05,-0.03699999999999999,0.016812373907195696,0.24466287,Not likely to rise,Declining
+Heroku,Cloud/DevOps,2026,0.201,-0.10399999999999998,0.09535104364326376,0.23952763,Not likely to rise,Declining
+Swift,Mobile,2026,1.508,-0.05899999999999994,0.4560024191109767,0.23848332,Not likely to rise,Declining
+Apollo GraphQL,Frontend,2026,0.251,-0.010000000000000009,0.1767605633802817,0.23201653,Not likely to rise,Declining
+Airflow,Data/ML,2026,0.804,-0.10999999999999999,0.6997389033942559,0.22781184,Not likely to rise,Stable
+DevOps,Domain,2026,6.184,-0.3899999999999997,0.47631518139104984,0.2251158,Not likely to rise,Declining
+Jenkins,Cloud/DevOps,2026,0.402,0.14100000000000001,0.18944392082940625,0.22493865,Not likely to rise,Declining
+Hadoop,Data/ML,2026,0.101,0.05700000000000001,0.019132411441560904,0.22282057,Not likely to rise,Declining
+Generative AI,Data/ML,2026,1.961,-0.9559999999999997,0.5261604507646901,0.2216863,Not likely to rise,Emerging
+RSpec,Testing,2026,0.101,0.05700000000000001,0.0743740795287187,0.22161177,Not likely to rise,Declining
+Salesforce,Other,2026,0.553,0.031000000000000028,0.4357762017336486,0.22117312,Not likely to rise,Stable
+Deep Learning,Data/ML,2026,1.257,0.08199999999999985,0.47237880496054113,0.21837285,Not likely to rise,Declining
+Cassandra,Database,2026,0.151,0.064,0.055453543885420495,0.21613015,Not likely to rise,Declining
+Kotlin,Language,2026,1.659,-0.4309999999999998,0.4250576479631053,0.21404001,Not likely to rise,Declining
+Cordova/Ionic,Mobile,2026,0.101,0.05700000000000001,0.07787201233616038,0.2126016,Not likely to rise,Declining
+NLP,Data/ML,2026,0.754,-0.42100000000000004,0.30538679627379506,0.21154083,Not likely to rise,Declining
+Puppet,Cloud/DevOps,2026,0.05,-0.081,0.016350555918901246,0.20923664,Not likely to rise,Declining
+Ruby,Language,2026,1.559,-0.09499999999999997,0.10860327412051549,0.20862219,Not likely to rise,Declining
+Chef,Cloud/DevOps,2026,0.05,-0.03699999999999999,0.016087516087516088,0.20726065,Not likely to rise,Declining
+D3.js,Frontend,2026,0.201,0.07,0.07122608079376329,0.20726065,Not likely to rise,Declining
+Ruby on Rails,Backend,2026,3.218,-0.4820000000000002,0.1889273762695943,0.20629714,Not likely to rise,Declining
+PHP,Language,2026,1.207,-0.14300000000000002,0.10591435591435591,0.20473404,Not likely to rise,Declining
+Bash/Shell,Language,2026,0.603,-0.006000000000000005,0.2678809418036428,0.19805479,Not likely to rise,Stable
+Elixir,Language,2026,0.955,-0.17699999999999994,0.36256643887623385,0.19662318,Not likely to rise,Declining
+Express,Backend,2026,0.553,0.07400000000000007,0.405425219941349,0.19446562,Not likely to rise,Stable
+Agile,Other,2026,1.006,-0.16900000000000004,0.13537881846319472,0.19409403,Not likely to rise,Declining
+Internet of Things,Domain,2026,1.156,-0.019000000000000128,0.45547675334909377,0.18471593,Not likely to rise,Declining
+Blockchain,Domain,2026,1.006,-1.171,0.2114333753678016,0.18406823,Not likely to rise,Declining
+Spark,Data/ML,2026,0.754,-0.20399999999999996,0.20268817204301073,0.18152134,Not likely to rise,Stable
+Django,Backend,2026,2.765,-0.45699999999999985,0.34022394487510765,0.1809048,Not likely to rise,Declining
+Erlang,Language,2026,0.101,0.101,0.05607995558023321,0.17486298,Not likely to rise,Declining
+JavaScript,Language,2026,5.279,-1.5999999999999996,0.1671468828167052,0.17469718,Not likely to rise,Declining
+Celery,Backend,2026,0.352,-0.17000000000000004,0.28003182179793157,0.16500418,Not likely to rise,Stable
+Selenium,Testing,2026,0.101,0.014000000000000012,0.08080000000000001,0.1621852,Not likely to rise,Declining
+RabbitMQ,Backend,2026,0.503,0.068,0.20708110333470567,0.15145335,Not likely to rise,Declining
+Kafka,Data/ML,2026,1.559,-0.357,0.44002257973468806,0.14820544,Not likely to rise,Declining
+Objective-C,Language,2026,0.201,-0.016999999999999987,0.04937361827560797,0.1480394,Not likely to rise,Declining
+Redshift,Database,2026,0.302,-0.0030000000000000027,0.24958677685950414,0.14753284,Not likely to rise,Stable
+Flask,Backend,2026,0.654,-0.30399999999999994,0.3001376778338688,0.14386427,Not likely to rise,Declining
+Nginx,Cloud/DevOps,2026,0.201,-0.06,0.052728226652675764,0.13963903,Not likely to rise,Declining
+NoSQL,Database,2026,0.201,-0.191,0.058515283842794766,0.13948365,Not likely to rise,Declining
+REST APIs,Backend,2026,1.357,0.09400000000000008,0.3617701946147694,0.13934161,Not likely to rise,Stable
+Bootstrap,Frontend,2026,0.151,0.064,0.056343283582089544,0.13841493,Not likely to rise,Declining
+Ansible,Cloud/DevOps,2026,0.804,0.020000000000000018,0.2908827785817656,0.13726565,Not likely to rise,Declining
+MySQL,Database,2026,1.659,-0.1259999999999999,0.16050696594427244,0.13535523,Not likely to rise,Declining
+HTML/CSS,Language,2026,1.357,-0.29699999999999993,0.07046788180921223,0.13248454,Not likely to rise,Declining
+Webpack,Frontend,2026,0.101,-0.11699999999999999,0.053046218487394964,0.12181189,Not likely to rise,Declining
+Microservices,Backend,2026,1.156,-0.45500000000000007,0.25666074600355243,0.11977733,Not likely to rise,Declining
+Redux,Frontend,2026,0.654,0.04500000000000004,0.09050650429006367,0.11429072,Not likely to rise,Declining
+Vue.js,Frontend,2026,1.609,-1.569,0.31188214770304323,0.10208261,Not likely to rise,Declining

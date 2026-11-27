@@ -1,0 +1,188 @@
+declining,declining_category,rank,replacement,replacement_label,replacement_rise_probability,score,context,network,semantic,timing,growth
+.NET,Backend,1,FastAPI,Emerging,0.524,0.675,0.215,0.026,0.429,0.809,1.0
+.NET,Backend,2,NestJS,Emerging,0.878,0.48,0.184,0.043,0.437,0.862,0.395
+.NET,Backend,3,WebRTC,Stable,0.879,0.32,0.257,0.0,0.442,0.535,0.168
+AJAX,Frontend,1,React,Stable,0.342,0.724,0.263,0.108,0.619,0.909,1.0
+AJAX,Frontend,2,Next.js,Emerging,0.826,0.326,0.193,0.105,0.559,0.504,0.281
+AJAX,Frontend,3,Tailwind CSS,Emerging,0.676,0.294,0.29,0.147,0.452,0.489,0.104
+Android,Mobile,1,React Native,Stable,0.281,0.642,0.323,0.067,0.546,0.602,1.0
+Android,Mobile,2,Flutter,Stable,0.503,0.491,0.49,0.077,0.669,0.778,0.206
+Angular,Frontend,1,React,Stable,0.342,0.673,0.46,0.256,0.625,0.56,1.0
+Angular,Frontend,2,Next.js,Emerging,0.826,0.587,0.398,0.181,0.537,0.817,0.548
+Angular,Frontend,3,Tailwind CSS,Emerging,0.676,0.493,0.47,0.171,0.461,0.804,0.204
+Ansible,Cloud/DevOps,1,Terraform,Stable,0.586,0.858,0.735,0.382,0.6,0.84,1.0
+Ansible,Cloud/DevOps,2,Google Cloud,Stable,0.286,0.792,0.661,0.312,0.595,0.78,0.934
+Ansible,Cloud/DevOps,3,GitHub Actions,Emerging,0.803,0.642,0.725,0.258,0.567,0.853,0.347
+Apollo GraphQL,Frontend,1,Next.js,Emerging,0.826,0.888,0.752,0.429,0.443,0.913,1.0
+Apollo GraphQL,Frontend,2,Tailwind CSS,Emerging,0.676,0.696,0.772,0.455,0.474,0.956,0.36
+Apollo GraphQL,Frontend,3,Svelte,Stable,0.551,0.566,0.68,0.115,0.344,0.859,0.158
+Backbone.js,Frontend,1,React,Stable,0.342,0.774,0.376,0.233,0.654,0.944,1.0
+Backbone.js,Frontend,2,Next.js,Emerging,0.826,0.374,0.283,0.134,0.664,0.558,0.281
+Backbone.js,Frontend,3,Tailwind CSS,Emerging,0.676,0.338,0.371,0.159,0.492,0.54,0.104
+Bootstrap,Frontend,1,React,Stable,0.342,0.738,0.37,0.173,0.434,0.844,1.0
+Bootstrap,Frontend,2,Next.js,Emerging,0.826,0.42,0.286,0.16,0.496,0.664,0.309
+Bootstrap,Frontend,3,Tailwind CSS,Emerging,0.676,0.379,0.378,0.196,0.466,0.642,0.115
+C#,Language,1,TypeScript,Stable,0.714,0.781,0.428,0.099,0.635,0.916,1.0
+C#,Language,2,Rust,Emerging,0.801,0.572,0.472,0.085,0.492,0.936,0.31
+C#,Language,3,Python,Stable,0.696,0.215,0.398,0.181,0.582,0.137,0.109
+Cassandra,Database,1,PostgreSQL,Stable,0.785,0.763,0.397,0.115,0.54,0.892,1.0
+Cassandra,Database,2,Snowflake,Emerging,0.806,0.497,0.464,0.132,0.532,0.842,0.187
+Cassandra,Database,3,BigQuery,Stable,0.276,0.462,0.42,0.132,0.582,0.859,0.107
+Chef,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.798,0.518,0.341,0.65,0.877,1.0
+Chef,Cloud/DevOps,2,Terraform,Stable,0.586,0.689,0.526,0.262,0.608,0.928,0.614
+Chef,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.646,0.452,0.185,0.589,0.907,0.579
+Clojure,Language,1,TypeScript,Stable,0.714,0.781,0.424,0.068,0.641,0.918,1.0
+Clojure,Language,2,Rust,Emerging,0.801,0.572,0.474,0.136,0.504,0.937,0.307
+Clojure,Language,3,Go,Stable,0.253,0.282,0.452,0.145,0.425,0.24,0.153
+CoffeeScript,Language,1,TypeScript,Stable,0.714,0.715,0.39,0.203,0.598,0.755,1.0
+CoffeeScript,Language,2,Go,Stable,0.253,0.504,0.374,0.097,0.355,0.874,0.264
+CoffeeScript,Language,3,Rust,Emerging,0.801,0.465,0.364,0.08,0.345,0.723,0.308
+Cordova/Ionic,Mobile,1,React Native,Stable,0.281,0.693,0.411,0.303,0.59,0.669,1.0
+Cordova/Ionic,Mobile,2,Flutter,Stable,0.503,0.485,0.48,0.087,0.429,0.723,0.251
+CouchDB,Database,1,PostgreSQL,Stable,0.785,0.701,0.409,0.143,0.541,0.695,1.0
+CouchDB,Database,2,Snowflake,Emerging,0.806,0.451,0.437,0.125,0.403,0.661,0.257
+CouchDB,Database,3,BigQuery,Stable,0.276,0.418,0.406,0.125,0.491,0.717,0.13
+D3.js,Frontend,1,React,Stable,0.342,0.728,0.411,0.218,0.646,0.772,1.0
+D3.js,Frontend,2,Next.js,Emerging,0.826,0.472,0.334,0.179,0.641,0.773,0.309
+D3.js,Frontend,3,Tailwind CSS,Emerging,0.676,0.417,0.39,0.189,0.512,0.748,0.115
+Deep Learning,Data/ML,1,LLMs,Emerging,0.903,0.829,0.642,0.267,0.493,0.844,1.0
+Deep Learning,Data/ML,2,AI Agents,Emerging,0.909,0.648,0.532,0.042,0.586,0.716,0.697
+Deep Learning,Data/ML,3,PyTorch,Emerging,0.637,0.634,0.824,0.321,0.454,0.935,0.143
+Django,Backend,1,FastAPI,Emerging,0.524,0.786,0.545,0.14,0.526,0.812,1.0
+Django,Backend,2,NestJS,Emerging,0.878,0.529,0.323,0.075,0.418,0.87,0.395
+Django,Backend,3,WebRTC,Stable,0.879,0.371,0.396,0.028,0.422,0.551,0.168
+Elasticsearch,Database,1,PostgreSQL,Stable,0.785,0.699,0.685,0.33,0.584,0.413,1.0
+Elasticsearch,Database,2,Snowflake,Emerging,0.806,0.682,0.719,0.16,0.345,0.894,0.431
+Elasticsearch,Database,3,ClickHouse,Stable,0.728,0.654,0.671,0.125,0.399,0.953,0.338
+Elixir,Language,1,TypeScript,Stable,0.714,0.838,0.782,0.313,0.367,0.732,1.0
+Elixir,Language,2,Rust,Emerging,0.801,0.656,0.702,0.16,0.494,0.799,0.466
+Elixir,Language,3,Python,Stable,0.696,0.64,0.719,0.224,0.46,0.647,0.554
+Ember.js,Frontend,1,React,Stable,0.342,0.691,0.295,0.152,0.657,0.779,1.0
+Ember.js,Frontend,2,Next.js,Emerging,0.826,0.441,0.22,0.179,0.643,0.822,0.281
+Ember.js,Frontend,3,Tailwind CSS,Emerging,0.676,0.407,0.309,0.229,0.51,0.807,0.104
+Erlang,Language,1,TypeScript,Stable,0.714,0.758,0.401,0.159,0.619,0.874,1.0
+Erlang,Language,2,Rust,Emerging,0.801,0.542,0.456,0.158,0.496,0.861,0.308
+Erlang,Language,3,Go,Stable,0.253,0.464,0.424,0.208,0.498,0.704,0.264
+Flask,Backend,1,FastAPI,Emerging,0.524,0.808,0.557,0.211,0.479,0.868,1.0
+Flask,Backend,2,NestJS,Emerging,0.878,0.562,0.339,0.067,0.395,0.953,0.395
+Flask,Backend,3,WebRTC,Stable,0.879,0.382,0.4,0.04,0.443,0.645,0.101
+Git,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.771,0.427,0.25,0.58,0.886,1.0
+Git,Cloud/DevOps,2,Terraform,Stable,0.586,0.636,0.411,0.207,0.661,0.884,0.614
+Git,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.616,0.39,0.178,0.624,0.88,0.579
+GraphQL,Backend,1,FastAPI,Emerging,0.524,0.842,0.703,0.232,0.489,0.822,1.0
+GraphQL,Backend,2,NestJS,Emerging,0.878,0.63,0.836,0.2,0.361,0.755,0.3
+Gulp/Grunt,Frontend,1,React,Stable,0.342,0.742,0.363,0.147,0.587,0.863,1.0
+Gulp/Grunt,Frontend,2,Next.js,Emerging,0.826,0.421,0.312,0.2,0.55,0.641,0.309
+Gulp/Grunt,Frontend,3,Tailwind CSS,Emerging,0.676,0.37,0.372,0.216,0.481,0.622,0.115
+HBase,Database,1,PostgreSQL,Stable,0.785,0.707,0.293,0.086,0.533,0.828,1.0
+HBase,Database,2,BigQuery,Stable,0.276,0.41,0.3,0.107,0.559,0.822,0.107
+HBase,Database,3,Snowflake,Emerging,0.806,0.401,0.343,0.107,0.536,0.675,0.187
+HTML/CSS,Language,1,TypeScript,Stable,0.714,0.728,0.358,0.188,0.598,0.826,1.0
+HTML/CSS,Language,2,Rust,Emerging,0.801,0.493,0.374,0.043,0.442,0.799,0.307
+HTML/CSS,Language,3,Go,Stable,0.253,0.394,0.361,0.101,0.408,0.669,0.153
+Hadoop,Data/ML,1,LLMs,Emerging,0.903,0.627,0.358,0.125,0.463,0.523,1.0
+Hadoop,Data/ML,2,Machine Learning,Stable,0.289,0.621,0.364,0.096,0.541,0.899,0.599
+Hadoop,Data/ML,3,PyTorch,Emerging,0.637,0.485,0.492,0.17,0.314,0.814,0.151
+Haml,Language,1,TypeScript,Stable,0.714,0.658,0.246,0.053,0.354,0.728,1.0
+Haml,Language,2,Go,Stable,0.253,0.486,0.245,0.071,0.57,0.908,0.303
+Haml,Language,3,Rust,Emerging,0.801,0.406,0.214,0.033,0.556,0.7,0.303
+Haskell,Language,1,TypeScript,Stable,0.714,0.793,0.752,0.145,0.621,0.628,1.0
+Haskell,Language,2,Python,Stable,0.696,0.739,0.749,0.185,0.531,0.622,0.847
+Haskell,Language,3,Rust,Emerging,0.801,0.672,0.817,0.235,0.484,0.705,0.495
+Heroku,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.593,0.448,0.167,0.59,0.331,1.0
+Heroku,Cloud/DevOps,2,Terraform,Stable,0.586,0.571,0.469,0.172,0.564,0.629,0.614
+Heroku,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.542,0.412,0.167,0.537,0.634,0.579
+Java,Language,1,TypeScript,Stable,0.714,0.789,0.397,0.131,0.547,0.971,1.0
+Java,Language,2,Rust,Emerging,0.801,0.584,0.474,0.158,0.425,0.969,0.308
+Java,Language,3,Go,Stable,0.253,0.362,0.427,0.219,0.433,0.395,0.264
+JavaScript,Language,1,TypeScript,Stable,0.714,0.787,0.388,0.183,0.694,0.973,1.0
+JavaScript,Language,2,Rust,Emerging,0.801,0.562,0.406,0.045,0.454,0.972,0.307
+JavaScript,Language,3,Go,Stable,0.253,0.295,0.399,0.091,0.456,0.332,0.153
+Jenkins,Cloud/DevOps,1,Terraform,Stable,0.586,0.863,0.75,0.395,0.621,0.839,1.0
+Jenkins,Cloud/DevOps,2,Google Cloud,Stable,0.286,0.752,0.671,0.329,0.615,0.71,0.876
+Jenkins,Cloud/DevOps,3,GitHub Actions,Emerging,0.803,0.686,0.747,0.258,0.529,0.824,0.487
+Kafka,Data/ML,1,LLMs,Emerging,0.903,0.776,0.512,0.153,0.382,0.816,1.0
+Kafka,Data/ML,2,AI Agents,Emerging,0.909,0.562,0.428,0.03,0.393,0.56,0.697
+Kafka,Data/ML,3,PyTorch,Emerging,0.637,0.515,0.637,0.242,0.512,0.802,0.105
+Knockout.js,Frontend,1,React,Stable,0.342,0.757,0.375,0.097,0.614,0.895,1.0
+Knockout.js,Frontend,2,Next.js,Emerging,0.826,0.381,0.291,0.118,0.643,0.573,0.281
+Knockout.js,Frontend,3,Tailwind CSS,Emerging,0.676,0.346,0.374,0.167,0.519,0.561,0.104
+Kotlin,Language,1,TypeScript,Stable,0.714,0.804,0.637,0.268,0.44,0.774,1.0
+Kotlin,Language,2,Rust,Emerging,0.801,0.637,0.639,0.196,0.561,0.838,0.434
+Kotlin,Language,3,Python,Stable,0.696,0.427,0.592,0.329,0.422,0.437,0.253
+Memcached,Database,1,PostgreSQL,Stable,0.785,0.721,0.363,0.181,0.576,0.801,1.0
+Memcached,Database,2,BigQuery,Stable,0.276,0.425,0.373,0.139,0.591,0.793,0.107
+Memcached,Database,3,Snowflake,Emerging,0.806,0.409,0.39,0.139,0.363,0.651,0.187
+Mesos,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.841,0.632,0.246,0.635,0.892,1.0
+Mesos,Cloud/DevOps,2,Terraform,Stable,0.586,0.742,0.607,0.259,0.641,0.94,0.68
+Mesos,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.707,0.546,0.236,0.581,0.919,0.657
+Microservices,Backend,1,FastAPI,Emerging,0.524,0.782,0.587,0.224,0.425,0.76,1.0
+Microservices,Backend,2,NestJS,Emerging,0.878,0.601,0.53,0.143,0.391,0.879,0.395
+Microservices,Backend,3,WebRTC,Stable,0.879,0.459,0.643,0.087,0.332,0.6,0.134
+MySQL,Database,1,PostgreSQL,Stable,0.785,0.747,0.343,0.134,0.697,0.897,1.0
+MySQL,Database,2,Snowflake,Emerging,0.806,0.423,0.333,0.103,0.395,0.818,0.118
+MySQL,Database,3,BigQuery,Stable,0.276,0.415,0.299,0.103,0.552,0.879,0.068
+NLP,Data/ML,1,LLMs,Emerging,0.903,0.866,0.736,0.333,0.568,0.863,1.0
+NLP,Data/ML,2,AI Agents,Emerging,0.909,0.675,0.618,0.038,0.544,0.709,0.697
+NLP,Data/ML,3,PyTorch,Emerging,0.637,0.64,0.881,0.219,0.43,0.935,0.105
+Nginx,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.768,0.459,0.241,0.611,0.845,1.0
+Nginx,Cloud/DevOps,2,Terraform,Stable,0.586,0.664,0.459,0.203,0.561,0.91,0.622
+Nginx,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.648,0.42,0.2,0.598,0.906,0.618
+NoSQL,Database,1,PostgreSQL,Stable,0.785,0.737,0.364,0.179,0.668,0.846,1.0
+NoSQL,Database,2,Snowflake,Emerging,0.806,0.435,0.392,0.102,0.355,0.726,0.187
+NoSQL,Database,3,BigQuery,Stable,0.276,0.427,0.36,0.102,0.592,0.815,0.107
+Objective-C,Language,1,TypeScript,Stable,0.714,0.725,0.307,0.109,0.467,0.87,1.0
+Objective-C,Language,2,Rust,Emerging,0.801,0.505,0.366,0.2,0.363,0.844,0.303
+Objective-C,Language,3,Go,Stable,0.253,0.486,0.33,0.143,0.454,0.826,0.303
+PHP,Language,1,TypeScript,Stable,0.714,0.731,0.309,0.102,0.457,0.886,1.0
+PHP,Language,2,Rust,Emerging,0.801,0.499,0.324,0.059,0.396,0.869,0.303
+PHP,Language,3,Go,Stable,0.253,0.494,0.307,0.042,0.447,0.847,0.328
+Perl,Language,1,TypeScript,Stable,0.714,0.727,0.39,0.053,0.433,0.791,1.0
+Perl,Language,2,Go,Stable,0.253,0.533,0.409,0.071,0.522,0.863,0.328
+Perl,Language,3,Rust,Emerging,0.801,0.499,0.425,0.069,0.488,0.769,0.303
+Puppet,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.779,0.453,0.264,0.592,0.885,1.0
+Puppet,Cloud/DevOps,2,Terraform,Stable,0.586,0.654,0.442,0.242,0.579,0.897,0.622
+Puppet,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.636,0.397,0.203,0.548,0.894,0.618
+R,Language,1,TypeScript,Stable,0.714,0.81,0.477,0.061,0.525,0.953,1.0
+R,Language,2,Rust,Emerging,0.801,0.606,0.568,0.139,0.571,0.946,0.303
+RabbitMQ,Backend,1,FastAPI,Emerging,0.524,0.733,0.462,0.173,0.44,0.738,1.0
+RabbitMQ,Backend,2,NestJS,Emerging,0.878,0.522,0.345,0.07,0.384,0.825,0.395
+RabbitMQ,Backend,3,WebRTC,Stable,0.879,0.31,0.41,0.026,0.491,0.418,0.101
+Redis,Database,1,PostgreSQL,Stable,0.785,0.698,0.429,0.229,0.536,0.664,1.0
+Redis,Database,2,Snowflake,Emerging,0.806,0.534,0.493,0.071,0.573,0.853,0.257
+Redis,Database,3,ClickHouse,Stable,0.728,0.495,0.463,0.077,0.576,0.839,0.184
+Redux,Frontend,1,Next.js,Emerging,0.826,0.871,0.667,0.308,0.501,0.946,1.0
+Redux,Frontend,2,Tailwind CSS,Emerging,0.676,0.667,0.683,0.275,0.441,0.944,0.374
+Redux,Frontend,3,Svelte,Stable,0.551,0.562,0.563,0.095,0.365,0.966,0.156
+Ruby,Language,1,TypeScript,Stable,0.714,0.77,0.389,0.156,0.466,0.921,1.0
+Ruby,Language,2,Rust,Emerging,0.801,0.537,0.401,0.091,0.637,0.907,0.303
+Ruby,Language,3,Go,Stable,0.253,0.485,0.394,0.141,0.615,0.758,0.303
+Ruby on Rails,Backend,1,FastAPI,Emerging,0.524,0.656,0.237,0.091,0.5,0.731,1.0
+Ruby on Rails,Backend,2,NestJS,Emerging,0.878,0.472,0.226,0.031,0.434,0.795,0.395
+Ruby on Rails,Backend,3,Laravel,Stable,0.301,0.349,0.372,0.0,0.679,0.504,0.173
+Sass,Language,1,TypeScript,Stable,0.714,0.754,0.338,0.184,0.467,0.925,1.0
+Sass,Language,2,Rust,Emerging,0.801,0.505,0.311,0.051,0.392,0.897,0.307
+Sass,Language,3,Go,Stable,0.253,0.343,0.326,0.101,0.406,0.549,0.153
+Scala,Language,1,TypeScript,Stable,0.714,0.842,0.567,0.213,0.594,0.96,1.0
+Scala,Language,2,Rust,Emerging,0.801,0.612,0.573,0.159,0.434,0.952,0.31
+Sinatra,Backend,1,FastAPI,Emerging,0.524,0.58,0.214,0.081,0.407,0.526,1.0
+Sinatra,Backend,2,NestJS,Emerging,0.878,0.403,0.208,0.042,0.363,0.606,0.395
+Sinatra,Backend,3,Laravel,Stable,0.301,0.285,0.356,0.053,0.5,0.431,0.069
+Solr/Lucene,Database,1,PostgreSQL,Stable,0.785,0.737,0.329,0.016,0.649,0.881,1.0
+Solr/Lucene,Database,2,DynamoDB,Stable,0.271,0.437,0.438,0.0,0.542,0.814,0.057
+Solr/Lucene,Database,3,BigQuery,Stable,0.276,0.415,0.346,0.0,0.597,0.833,0.068
+Swift,Mobile,1,Flutter,Stable,0.503,0.72,0.61,0.118,0.59,0.549,1.0
+Vagrant,Cloud/DevOps,1,Kubernetes,Stable,0.362,0.809,0.52,0.209,0.599,0.909,1.0
+Vagrant,Cloud/DevOps,2,Terraform,Stable,0.586,0.69,0.522,0.22,0.639,0.935,0.614
+Vagrant,Cloud/DevOps,3,Google Cloud,Stable,0.286,0.652,0.458,0.175,0.658,0.92,0.579
+Vue.js,Frontend,1,Next.js,Emerging,0.826,0.86,0.668,0.212,0.672,0.911,1.0
+Vue.js,Frontend,2,Tailwind CSS,Emerging,0.676,0.644,0.693,0.206,0.503,0.825,0.413
+Vue.js,Frontend,3,Svelte,Stable,0.551,0.543,0.682,0.036,0.581,0.817,0.129
+Webpack,Frontend,1,Next.js,Emerging,0.826,0.834,0.613,0.271,0.545,0.89,1.0
+Webpack,Frontend,2,Tailwind CSS,Emerging,0.676,0.641,0.645,0.318,0.447,0.905,0.374
+Webpack,Frontend,3,Svelte,Stable,0.551,0.539,0.543,0.114,0.362,0.919,0.156
+iOS,Mobile,1,React Native,Stable,0.281,0.662,0.348,0.107,0.555,0.638,1.0
+iOS,Mobile,2,Flutter,Stable,0.503,0.516,0.556,0.083,0.399,0.787,0.206
+jQuery,Frontend,1,React,Stable,0.342,0.768,0.359,0.208,0.488,0.944,1.0
+jQuery,Frontend,2,Next.js,Emerging,0.826,0.374,0.264,0.167,0.612,0.578,0.28
+jQuery,Frontend,3,Tailwind CSS,Emerging,0.676,0.341,0.359,0.2,0.491,0.56,0.104

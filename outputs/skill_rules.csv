@@ -1,0 +1,24 @@
+skill,category,pattern,meaning
+Go,Language,"(?i:\bgolang\b)|(?i:(?<=[,/]\s)go(?=\s*[,/|).]|\s*$))|\bGo\b(?=\s*[,/|)&+]|\s+(?:and|or)\s+[A-Z])|(?<=[,/(|&]\s)Go\b(?!-)|(?<=[,/(|&])Go\b(?!-)|\b(?:in|with|using|written in)\s+Go\b(?![- ]to\b)|\bGo\b(?=\s*\(|\s+(?:experience|developer|developers|engineer|engineers|backend|services|code|microservices|on Kubernetes)\b)|\bGO\b(?=\s+[Bb]ackend)|(?<=[Ss]tack:\s)Go\b|(?<=\band\s)Go\b(?=\s*[.,)]|\s+where\b)|(?<=\bto\s)Go\b(?=\s*[.,(])","Golang, or 'Go' in a list of skills / after 'in', 'with', 'using'"
+R,Language,"(?<![&\w])R\b(?![&'.\-]|\s*&)(?=\s*[,/|)]|\s+(?:and|or)\s+\w|\s+(?:programming|language|Studio|Shiny))|(?<=[,/(]\s)R\b(?![&'])|(?<=[,/(])R\b(?![&'])|\bRStudio\b","capital 'R' in a list of skills, never 'R&D'"
+C,Language,"(?<!Series )(?<!Round )(?<!Vitamin )(?<![\w.#+-])C\b(?![+#\w.-])(?=\s*[,/|)]|\s+(?:and|or)\s+[A-Z]|\s+programming)|(?<!Series )(?<=[,/(]\s)C\b(?![+#\w.-])|(?<=[,/(])C\b(?![+#\w.-])|\bC/C\+\+|\bembedded C\b","capital 'C' in a list of skills or 'C/C++', never 'Series C' or 'C-level'"
+Swift,Mobile,"(?<!Taylor )\bSwift\b(?!\s+(?:growth|pace|response|turnaround))|\bSwiftUI\b|(?<=[,/]\s)swift(?=\s*[,/|).]|\s*$)","capital 'Swift', not 'swift growth'"
+Rust,Language,"\bRust\b(?!\s+Belt)|(?<=[,/]\s)rust(?=\s*[,/|).]|\s*$)","capital 'Rust', not 'Rust Belt'"
+Spring,Backend,"\bSpring\s?(?:Boot|Framework|MVC|Cloud|Batch|Data|REST)\b|\bJava[ /,]+Spring\b|\bSpring[ /,]+(?:Java|Hibernate|Kotlin)\b","'Spring Boot/Framework/MVC/REST' or Spring next to Java, never the season"
+Unity,Game dev,\bUnity(?:3D|\s?3D)?\b(?!\s+of\b),"capital 'Unity', not 'unity of'"
+React,Frontend,"\bReact\b(?!\s+Native)(?![- ]native)|(?<=[,/]\s)react(?=\s*[,/|).]|\s*$)|(?<=[(/])react(?=\s*[,/|).])|(?<![\w.])react(?=/[a-z])","capital 'React', or lowercase 'react' inside a list or next to a slash; not the verb 'react'"
+Node.js,Backend,"\bNode\b(?![- ]?(?:of|in)\b)|(?<=[,/]\s)node(?=\s*[,/|).]|\s*$)|(?<=[(/])node(?=\s*[,/|).])|(?<![\w.])node(?=/[a-z])","capital 'Node', or lowercase 'node' inside a list or next to a slash; not 'a node in a graph'"
+Spark,Data/ML,\bSpark\b(?!\s+(?:of|joy|a|an|the|curiosity|innovation|creativity|change)\b),"capital 'Spark', not 'spark joy / spark innovation'"
+Ruby on Rails,Backend,\bRails\b|\bRoR\b,"capital 'Rails' or 'RoR', not 'guard rails'"
+Bootstrap,Frontend,\bBootstrap\b(?!ped),"capital 'Bootstrap', not 'bootstrapped startup'"
+Julia,Language,"\bJulia\b(?=\s*[,/|)]|\s+(?:and|or)\s+[A-Z])|(?<=[,/(]\s)Julia\b","'Julia' in a list of skills, not a person"
+Elm,Language,\bElm\b(?!\s+(?:St|Street|Ave)),"capital 'Elm', not 'Elm Street'"
+Chef,Cloud/DevOps,"\bChef\b(?=\s*[,/|)]|\s+(?:and|or)\s+[A-Z])|(?<=[,/(]\s)Chef\b|(?<=[,/(])Chef\b|(?i:(?:puppet|ansible|terraform|cfengine|docker|ec2)\W{1,5}(?:\w+\W{1,5}){0,3}chef\b)|(?i:\bchef\W{1,5}(?:\w+\W{1,5}){0,3}(?:puppet|ansible|terraform|cfengine|docker|recipes|cookbooks|configuration))","'Chef' in a list of tools or near Puppet / Ansible / Terraform / recipes, not a cook"
+AI,Domain,\bAI\b|\bA\.I\.(?=\s),"capital 'AI' (marks AI as a company focus, see Domain)"
+Ember.js,Frontend,\bEmber\b,capital 'Ember'
+Backbone.js,Frontend,\bBackbone\b,"capital 'Backbone', not 'the backbone of'"
+Meteor,Frontend,\bMeteor\b,capital 'Meteor'
+Express,Backend,"\b(?:Node|node\.?js|Node\.js)\s*[/+&,]\s*Express\b|\bExpress\s*[/+&,]\s*(?:Node|React|Mongo)|(?<=[,/]\s)Express(?=\s*[,/|)])|\bExpressJS\b|(?i:\b(?:node(?:\.?js)?|angular|react|vue|mongo(?:db)?)\s*(?:/|&|\+|,|\band\b)\s*express\b(?!\s+(?:your|our|their|interest|yourself)\b))|(?i:\bexpress(?:\.?js)?\s*(?:/|&|\+|,|\band\b)\s*(?:node|react|mongo|angular)\b)",'Express' only next to Node / React / Angular / Vue / Mongo (any case)
+Knockout.js,Frontend,"\bKnockout\b(?=\s*[,/|)])|(?<=[,/(]\s)Knockout\b",'Knockout' in a list of frameworks
+CI/CD,Cloud/DevOps,\bCI\b(?![/&-]),capital 'CI' (continuous integration); 'CI/CD' itself is in the dictionary
+Nix,Cloud/DevOps,"\bNix\b(?=\s*[,/|)])|(?<=[,/(]\s)Nix\b|\bNixOS\b",'Nix' in a list of tools

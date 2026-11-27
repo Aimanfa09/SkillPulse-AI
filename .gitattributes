@@ -1,0 +1,14 @@
+# Treat these as binary so git never changes their line endings
+*.pdf binary
+*.png binary
+*.jpg binary
+*.parquet binary
+*.joblib binary
+
+# Text files: store with LF, let Windows use CRLF locally
+*.py text eol=lf
+*.md text
+*.csv text
+*.ipynb text eol=lf
+*.toml text eol=lf
+*.bat text eol=crlf

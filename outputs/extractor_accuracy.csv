@@ -1,0 +1,5 @@
+sample,TP,FP,FN,precision,recall,F1
+"HN, technology skills",3595,291,35,0.925,0.99,0.957
+"HN, incl. domains",3646,620,35,0.855,0.99,0.918
+"LinkedIn, technology skills",1581,182,115,0.897,0.932,0.914
+"LinkedIn, incl. domains",1622,309,117,0.84,0.933,0.884

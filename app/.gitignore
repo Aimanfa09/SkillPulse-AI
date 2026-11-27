@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+_apptest*.py
+_shots.py
+.streamlit/secrets.toml

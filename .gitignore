@@ -1,0 +1,15 @@
+# secrets - never upload
+.env
+.streamlit/secrets.toml
+
+# raw downloaded data (too big for GitHub; sources are listed in README)
+data/
+
+# large cleaned files (over 30 MB) - rebuilt by notebook 01
+outputs/hn_posts_clean.parquet
+outputs/hn_company_year.parquet
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
