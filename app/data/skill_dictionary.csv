@@ -1,0 +1,312 @@
+skill,aliases,category,source
+.NET,.net core; asp dotnet; asp.net; asp.net framework; dotnet; dotnet core; dotnet mvc,Backend,curated + ESCO
+Akka,akka,Backend,curated
+Apache Tomcat,apache tomcat; tomcat,Backend,curated + ESCO
+CMake,cmake,Backend,curated
+Celery,celery,Backend,curated
+Django,django,Backend,curated
+Express,express.js; expressjs,Backend,curated
+FastAPI,fastapi,Backend,curated
+Flask,flask,Backend,curated
+GraphQL,graphql,Backend,curated
+Hasura,hasura,Backend,curated
+Hibernate,hibernate,Backend,curated
+Laravel,laravel,Backend,curated
+Maven,apache maven; maven,Backend,curated + ESCO
+Microservices,micro services; microservice; microservices,Backend,curated
+NestJS,nest.js; nestjs,Backend,curated
+Node.js,node js; node.js; nodejs,Backend,curated
+Phoenix (Elixir),elixir/phoenix; phoenix framework; phoenix/elixir,Backend,curated
+Prisma,prisma,Backend,curated
+Qt,qt,Backend,curated
+REST APIs,rest api; rest apis; restful; restful api; restful apis,Backend,curated
+RabbitMQ,activemq; nats; rabbitmq,Backend,curated
+Ruby on Rails,ruby on rails,Backend,curated
+SQLAlchemy,sqlalchemy,Backend,curated
+Sidekiq,sidekiq,Backend,curated
+Sinatra,sinatra,Backend,curated
+Spring,spring boot; spring framework; spring mvc; springboot,Backend,curated
+Symfony,symfony,Backend,curated
+Thrift,thrift,Backend,curated
+WebRTC,webrtc,Backend,curated
+WebSockets,socket.io; websocket; websockets,Backend,curated
+gRPC,grpc; protobuf; protocol buffers,Backend,curated
+AWS,amazon web services; aurora; aws; cloudformation; cloudfront; ec2; ecs; elb; emr; kinesis; rds; s3; sns; sqs; vpc,Cloud/DevOps,curated
+Ansible,ansible; ansible automation tool,Cloud/DevOps,curated + ESCO
+Azure,azure,Cloud/DevOps,curated
+CI/CD,ci cd; ci/cd; continuous delivery; continuous deployment; continuous integration,Cloud/DevOps,curated
+Capistrano,capistrano,Cloud/DevOps,curated
+Chef,(context rule),Cloud/DevOps,curated rule
+CircleCI,circle ci; circleci,Cloud/DevOps,curated
+Datadog,datadog,Cloud/DevOps,curated
+Docker,docker,Cloud/DevOps,curated
+Git,git,Cloud/DevOps,curated
+GitHub Actions,github actions,Cloud/DevOps,curated
+Google Cloud,app engine; appengine; gce; gcp; google cloud; google cloud platform,Cloud/DevOps,curated
+Grafana,grafana; graphite,Cloud/DevOps,curated
+HashiCorp Vault/Consul,consul; hashicorp vault,Cloud/DevOps,curated
+Heroku,heroku,Cloud/DevOps,curated
+Jenkins,jenkins; jenkins ci; jenkins continuous integration server; teamcity,Cloud/DevOps,curated + ESCO
+Kubernetes,helm; k8s; kubernetes,Cloud/DevOps,curated
+Linux,centos; debian; linux; ubuntu; unix,Cloud/DevOps,curated
+Mesos,mesos,Cloud/DevOps,curated
+Nginx,haproxy; nginx; varnish,Cloud/DevOps,curated
+Nix,nixos,Cloud/DevOps,curated
+OpenStack,openstack,Cloud/DevOps,curated
+Prometheus,prometheus,Cloud/DevOps,curated
+Puppet,puppet,Cloud/DevOps,curated + ESCO
+SaltStack,saltstack,Cloud/DevOps,curated
+Sentry,sentry,Cloud/DevOps,curated
+Serverless,aws lambda; serverless,Cloud/DevOps,curated
+Terraform,packer; pulumi; terraform,Cloud/DevOps,curated
+Vagrant,vagrant; vagrant software; vagrant tool,Cloud/DevOps,curated + ESCO
+Vercel,vercel,Cloud/DevOps,curated
+ZooKeeper,zookeeper,Cloud/DevOps,curated
+AI Agents,agentic; ai agent; ai agents; llm agents,Data/ML,curated
+Airflow,airflow,Data/ML,curated
+CUDA,cuda,Data/ML,curated
+Computer Vision,computer vision,Data/ML,curated
+Databricks,databricks,Data/ML,curated
+Deep Learning,deep learning; neural network; neural networks,Data/ML,curated
+Flink,flink,Data/ML,curated
+Generative AI,gen ai; genai; generative ai,Data/ML,curated
+Hadoop,apache hadoop; hadoop; hdfs; map reduce; mapreduce,Data/ML,curated + ESCO
+Hive,hive,Data/ML,curated
+Hugging Face,hugging face; huggingface,Data/ML,curated
+Jupyter,jupyter,Data/ML,curated
+Kafka,kafka,Data/ML,curated
+Keras,keras,Data/ML,curated
+LLMs,gpt; langchain; large language model; large language models; llm; llms; prompt engineering; rag,Data/ML,curated
+Looker,looker,Data/ML,curated
+Machine Learning,machine learning; ml,Data/ML,curated
+NLP,natural language processing; nlp,Data/ML,curated
+NumPy/SciPy,numpy; scipy,Data/ML,curated
+Power BI,power bi; powerbi,Data/ML,curated
+Presto/Trino,presto; trino,Data/ML,curated
+PyTorch,pytorch,Data/ML,curated
+Spark,apache spark; pyspark; spark streaming,Data/ML,curated
+Tableau,tableau,Data/ML,curated
+TensorFlow,tensorflow,Data/ML,curated
+Vector databases,pgvector; pinecone; vector database; vector databases; vector db; weaviate,Data/ML,curated
+dbt,dbt,Data/ML,curated
+pandas,pandas,Data/ML,curated
+scikit-learn,scikit; scikit learn; sklearn,Data/ML,curated
+BigQuery,big query; bigquery,Database,curated
+Brightspace,brightspace; brightspace learning environment; brightspace learning management system; d2l brightspace; desire2learn brightspace,Database,ESCO
+CA Datacom/DB,ca datacom; ca datacom/db; ca-datacom/db; datacom/db,Database,ESCO
+Cassandra,cassandra,Database,curated
+ClickHouse,clickhouse,Database,curated
+CouchDB,couchbase; couchdb,Database,curated
+DB2,db2; db2 connect; db2 database software; db2 for i; db2 for z/os; db2 on cloud; ibm db2; ibm db2 database software,Database,ESCO
+DynamoDB,dynamo db; dynamodb,Database,curated
+Edmodo,edmodo; edmodo e-learning platform; edmodo education platform; edmodo online learning tool,Database,ESCO
+Elasticsearch,elastic search; elasticsearch; elk; elk stack,Database,curated
+Engrade,engrade; engrade e-learning platform,Database,ESCO
+Filemaker,filemaker; filemaker go; filemaker pro,Database,ESCO
+Firebase,firebase,Database,curated
+Grovo,grovo; grovo e-learning platform,Database,ESCO
+HBase,hbase,Database,curated
+IBM InfoSphere DataStage,cognos data manager; ibm infosphere datastage; infosphere datastage mvs edition,Database,ESCO
+IBM InfoSphere Information Server,ibm infosphere information server,Database,ESCO
+IBM Informix,ibm informix; informix advanced enterprise edition; informix advanced workgroup edition; informix dynamic server; informix enterprise edition; informix express edition; informix extended parallel server; informix workgroup edition,Database,ESCO
+InfluxDB,influxdb,Database,curated
+Informatica PowerCenter,informatica power center; informatica powercenter; powercenter informatica,Database,ESCO
+JSSS,javascript style sheets; jsss,Database,ESCO
+KDevelop,kdevelop; kdevelop platform; kdevplatform,Database,ESCO
+LAMS,lams; learning activity management system,Database,ESCO
+Litmos,litmos; litmos platform,Database,ESCO
+MarkLogic,marklogic; marklogic non-relational database; marklogic nosql database,Database,ESCO
+Memcached,memcache; memcached,Database,curated
+Microsoft Access,microsoft access; microsoft office access; ms access,Database,ESCO
+MongoDB,mongo; mongodb,Database,curated
+Moodle,moodle; moodle e-learning platform,Database,ESCO
+MySQL,mariadb; mysql; mysql classic edition; mysql cluster cge; mysql embedded (oem/isv); mysql enterprise edition; mysql standard edition,Database,curated + ESCO
+Neo4j,neo4j,Database,curated
+NoSQL,nosql; nosql database management system; nosql non-relational database,Database,curated + ESCO
+ObjectStore,ignite objectstore; ignite’s objectstore standard edition; objectstore; objectstore standard edition,Database,ESCO
+OpenEdge Database,openedge database; openedge rdbms,Database,ESCO
+Oracle DB,oracle database; oracle db; pl/sql; plsql,Database,curated
+Oracle Data Integrator,odi; oracle data integrator,Database,ESCO
+Oracle Relational Database,oracle rdb; oracle relational database; rdb,Database,ESCO
+Oracle Warehouse Builder,oracle warehouse builder; owb,Database,ESCO
+Pentaho Data Integration,pdi; pentaho data integration; pentaho kettle,Database,ESCO
+PostgreSQL,postgis; postgres; postgresql; psql,Database,curated + ESCO
+QlikView Expressor,qlikview expressor; qv expressor; qve,Database,ESCO
+Redis,redis,Database,curated
+Redshift,redshift,Database,curated
+SAP Data Services,sap; sap analytics cloud; sap data services,Database,ESCO
+SAS Data Management,sas data management; sas data management software,Database,ESCO
+SQL Server,ms sql; ms sql server; mssql; sql server,Database,curated + ESCO
+SQL Server Integration Services,microsoft ssis; sql server integration services; ssis,Database,ESCO
+SQLite,sqlite,Database,curated
+Sakai,sakai; sakai project,Database,ESCO
+Schoology,schoology; schoology e-learning platform,Database,ESCO
+Snowflake,snowflake,Database,curated
+Solr/Lucene,lucene; solr,Database,curated
+Supabase,supabase,Database,curated
+Taleo,taleo; taleo e-learning platform,Database,ESCO
+Teradata Database,teradata; teradata database; teradata integrated data warehouse,Database,ESCO
+TripleStore,rdf store; triplestore,Database,ESCO
+WizIQ,wiziq; wiziq e-learning platform; wiziq program; wiziq programme,Database,ESCO
+Xcode,xcode; xcode ide,Database,ESCO
+AI,(context rule),Domain,curated rule
+Blockchain,blockchain; ethereum; smart contract; smart contracts; web3,Domain,curated
+Data Engineering,data engineering; data pipeline; data pipelines; etl,Domain,curated
+Data Science,data mining; data science,Domain,curated
+DevOps,devops; devops based software development; devops development; devops methodology,Domain,curated + ESCO
+Distributed Systems,distributed system; distributed systems,Domain,curated
+Embedded/firmware,embedded c; embedded software; embedded systems; firmware; rtos,Domain,curated
+Internet of Things,information appliances; internet of things; iot; pervasive systems; smart devices; ubiquitous computing,Domain,ESCO
+Robotics,robotics,Domain,curated
+AJAX,ajax; ajax software; ajax techniques; ajax technology,Frontend,curated + ESCO
+Angular,angular; angular js; angular related algorithms; angular techniques and principles; angular.js; angularjs; coding in angular; programming paradigms in angular; testing in angular,Frontend,curated + ESCO
+Apollo GraphQL,apollo; apollo graphql,Frontend,curated
+Babel,babel,Frontend,curated
+Backbone.js,backbone js; backbone.js; backbonejs,Frontend,curated
+Bootstrap,(context rule),Frontend,curated rule
+D3.js,d3; d3.js; d3js,Frontend,curated
+Electron,electron,Frontend,curated
+Ember.js,ember js; ember.js; emberjs,Frontend,curated
+Gulp/Grunt,grunt; grunt.js; gulp; gulp.js,Frontend,curated
+Knockout.js,knockout.js; knockoutjs,Frontend,curated
+Meteor,(context rule),Frontend,curated rule
+MobX,mobx,Frontend,curated
+Next.js,next js; next.js; nextjs,Frontend,curated
+React,react js; react.js; reactjs,Frontend,curated
+Redux,redux,Frontend,curated
+Storybook,storybook,Frontend,curated
+Svelte,svelte; sveltekit,Frontend,curated
+Tailwind CSS,tailwind; tailwind css; tailwindcss,Frontend,curated
+Vue.js,vue; vue js; vue.js; vuejs,Frontend,curated
+WebGL/OpenGL,opengl; three.js; threejs; webgl,Frontend,curated
+Webpack,webpack,Frontend,curated
+jQuery,jquery,Frontend,curated
+CryEngine,cryengine,Game dev,ESCO
+Frostbite,frostbite; frostbite 1.5; frostbite 2; frostbite 3,Game dev,ESCO
+GameSalad,gamesalad; gamesalad interface; gamesalad platform,Game dev,ESCO
+Gamemaker Studio,gamemaker engine; gamemaker studio,Game dev,ESCO
+Havok Vision,havok vision; havok vision game engine,Game dev,ESCO
+HeroEngine,heroengine; heroengine collaborative platform,Game dev,ESCO
+Project Anarchy,project anarchy; project anarchy design tools; project anarchy development environments; project anarchy software framework; project anarchy toolset,Game dev,ESCO
+Unity,(context rule),Game dev,curated rule
+id Tech,id tech; id tech software,Game dev,ESCO
+ABAP,abap; abap programming techniques; abap software development; abap software techniques,Language,ESCO
+APL,apl; apl programming paradigms,Language,ESCO
+Assembly,arm assembly; asm; assembly language; x86 assembly,Language,curated
+Bash/Shell,bash; shell script; shell scripting,Language,curated
+C,(context rule),Language,curated rule
+C#,c sharp; c#; csharp,Language,curated + ESCO
+C++,c plus plus; c++; c++ framework; c++ software; cpp,Language,curated + ESCO
+COBOL,cobol; cobol applications; cobol programming language; cobol software,Language,curated + ESCO
+Clojure,clojure; clojurescript,Language,curated
+CoffeeScript,coffeescript; coffeescript algorithms; coffeescript coding techniques; coffeescript programming paradigms; coffeescript software development principles; coffeescript software development techniques,Language,curated + ESCO
+Dart,dart,Language,curated
+Elixir,elixir,Language,curated
+Elm,(context rule),Language,curated rule
+Erlang,erlang; erlang programming language,Language,curated + ESCO
+F#,f#; fsharp,Language,curated
+Fortran,fortran,Language,curated
+Go,(context rule),Language,curated rule
+Groovy,groorvy software development; groovy; groovy programming language; groovy software techniques,Language,curated + ESCO
+HTML/CSS,cascading style sheets; css; css3; html; html5,Language,curated + ESCO
+Haml,haml,Language,curated
+Haskell,haskell; haskell techniques,Language,curated + ESCO
+IBM WebSphere,ibm websphere; websphere application server,Language,ESCO
+Java,java; java 2; java 2 enterprise edition,Language,curated + ESCO
+JavaScript,client-side javascript; csjs; ecmascript; es6; escript; javascript; js; live script; mocha; server-side javascript; vanilla js,Language,curated + ESCO
+Julia,(context rule),Language,curated rule
+Kotlin,kotlin,Language,curated
+Lisp,common lisp; common lisp programming language; lisp; lisp algorithms; lisp coding techniques; lisp programming paradigms; lisp software development principles; lisp software development techniques,Language,curated + ESCO
+Lua,lua,Language,curated
+MATLAB,matlab; matlab algorithms; matlab coding techniques; matlab programming paradigms; matlab software development principles; matlab software development techniques,Language,curated + ESCO
+OCaml,ocaml,Language,curated
+Objective-C,obj c; objc; objective c; objective-c,Language,curated + ESCO
+OpenEdge Advanced Business Language,openedge advanced business language,Language,ESCO
+Oracle WebLogic,oracle weblogic; oracle weblogic server,Language,ESCO
+PHP,hypertext preprocessor; personal home page; php,Language,curated + ESCO
+Pascal,pascal,Language,ESCO
+Perl,perl; ponie,Language,curated + ESCO
+Prolog,prolog,Language,ESCO
+Python,python; python 3; python 3k; python2; python3,Language,curated + ESCO
+R,(context rule),Language,curated rule
+Ruby,ruby,Language,curated + ESCO
+Rust,(context rule),Language,curated rule
+SAP R3,sap erp; sap r/1; sap r/2; sap r/3; sap r/3 enterprise edition; sap r3; sap s/4 hana,Language,ESCO
+SAS language,sas algorithm; sas algorithms; sas coding; sas language; sas programming language; sas testing,Language,ESCO
+SQL,informix 4gl/sql; sequel; sql; subquery,Language,curated + ESCO
+Sass,sass; scss; syntactically awesome stylesheets,Language,curated + ESCO
+Scala,scala; scala programming language,Language,curated + ESCO
+Smalltalk,smalltalk; smalltalk programming system,Language,ESCO
+Solidity,solidity; solidity principles; solidity software; solidity techniques,Language,curated + ESCO
+TypeScript,ts; typescript; typescript programming language,Language,curated + ESCO
+VBScript,vbscript; vbscript algorithms; vbscript coding techniques; vbscript for web-based scripting; vbscript programming paradigms; vbscript scripting techniques,Language,ESCO
+Visual Basic,vb; vb.net; visual basic,Language,ESCO
+WildFly,jboss; wildfly,Language,ESCO
+Zig,zig,Language,curated
+Android,android,Mobile,curated + ESCO
+Cordova/Ionic,cordova; ionic; phonegap,Mobile,curated
+Flutter,flutter,Mobile,curated
+React Native,react native; reactnative,Mobile,curated
+Swift,(context rule),Mobile,curated rule
+Xamarin,xamarin,Mobile,curated
+iOS,ios; ios (operating system); ipados; iphone os; iphoneos,Mobile,curated + ESCO
+ABBYY FineReader,abbyy finereader; abbyy finereader pdf software; ocr software,Other,ESCO
+ATM systems,abms; atm system; atm systems; automated banking machines; automated teller machine systems; automated teller machines; automatic teller machine systems; cash machines; cash points; holes in the wall; minibanks,Other,ESCO
+Adobe Illustrator,adobe illustrator; adobe illustrator cc,Other,ESCO
+Adobe Photoshop,adobe photoshop; adobe photoshop cc; adobe photoshop elements,Other,ESCO
+Adobe Photoshop Lightroom,adobe photoshop lightroom,Other,ESCO
+Agile,agile; kanban; scrum,Other,curated
+BlackBerry,blackberry; blackberry system,Other,ESCO
+Capture One,capture one; capture one computer programme; capture one software,Other,ESCO
+Codenvy,codenvy; codenvy platform; codenvy tool,Other,ESCO
+Drupal,drupal; drupal cms; drupal content management system; drupal web platform,Other,ESCO
+Eclipse,eclipse; eclipse ide; knowledge of eclipse,Other,ESCO
+FPGA,fpga; verilog; vhdl,Other,curated
+Figma,figma,Other,curated
+GDPR,eu data protection; gdpr; general data protection regulation; knowledge of gdpr,Other,ESCO
+GIMP,gimp; gimp for digital editing; gimp for graphics composition; gimp software; gnu image manipulation program,Other,ESCO
+Jira,jira,Other,curated
+Joomla,joomla; joomla software,Other,ESCO
+LDAP,ldap; lightweight directory access protocol,Other,ESCO
+LINQ,language integrated query; linq,Other,ESCO
+MDX,mdx; multidimensional expressions,Other,ESCO
+Microsoft Visio,microsoft office visio; microsoft visio; ms visio; office visio 2003; office visio 2007; visio 2000; visio 2002; visio 2010; visio 2013; visio 2016,Other,ESCO
+Microsoft Visual C++,microsoft visual c++; ms visual c++; msvc; vc++; visual c++,Other,ESCO
+Monte Carlo simulation,monte carlo method; monte carlo model; monte carlo simulation,Other,ESCO
+N1QL,couchbase query language; n1ql,Other,ESCO
+Octopus Deploy,octopus deploy; octopus deploy software program,Other,ESCO
+OmniPage,omnipage; omnipage computer program; omnipage ocr software; omnipage software,Other,ESCO
+Oracle Application Development Framework,oracle adf; oracle application development framework,Other,ESCO
+SPARQL,sparql,Other,ESCO
+STAF,staf; staf software,Other,ESCO
+Salesforce,salesforce,Other,curated
+Shopify,shopify,Other,curated
+SketchBook Pro,autodesk sketchbook pro; sketchbook; sketchbook pro,Other,ESCO
+Synfig,synfig; synfig studio,Other,ESCO
+Unreal Engine,unreal; unreal engine; unreal engine software,Other,curated + ESCO
+Vyper,vyper; vyper software,Other,ESCO
+WebAssembly,wasm; webassembly,Other,curated
+WebCMS,webcms; webcms software systems,Other,ESCO
+WordPress,wordpress; wordpress cms,Other,curated + ESCO
+XQuery,xquery; xquery language,Other,ESCO
+Aircrack,aircrack,Security,ESCO
+Backbox,backbox,Security,ESCO
+BlackArch,blackarch; blackarch testing tool,Security,ESCO
+Cain and Abel,cain and abel,Security,ESCO
+John The Ripper,john the ripper,Security,ESCO
+Kali Linux,kali docs; kali linux; kali linux distribution; kali nethunter; kali penetration testing tool; kali tools,Security,ESCO
+Maltego,maltego; maltego cybersecurity tool; maltego digital forensics tool; maltego forensics,Security,ESCO
+Metasploit,metasploit; metasploit penetration testing tool,Security,ESCO
+Nessus,nessus; nessus vulnerability scanner,Security,ESCO
+Nexpose,nexpose; rapid7 nexpose,Security,ESCO
+OWASP ZAP,owasp zap; owasp zed; owasp zed attack proxy,Security,ESCO
+Parrot Security OS,os - parrot security; parrot security os,Security,ESCO
+Samurai Web Testing Framework,owasp samurai wtf; samurai web testing framework; samuraiwtf,Security,ESCO
+THC Hydra,hydra; thc hydra,Security,ESCO
+WhiteHat Sentinel,whitehat sentinel; whitehat sentinel baseline edition; whitehat sentinel premium edition; whitehat sentinel standard edition,Security,ESCO
+Wireshark,wireshark; wireshark tool,Security,ESCO
+Cypress,cypress,Testing,curated
+Jest,jest,Testing,curated
+RSpec,rspec,Testing,curated
+Selenium,selenium,Testing,curated
+TDD,tdd; test driven; test driven development; test-driven development,Testing,curated

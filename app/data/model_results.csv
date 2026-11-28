@@ -1,0 +1,9 @@
+model,accuracy,balanced acc.,precision (rise),recall (rise),F1 (rise),ROC-AUC
+Majority (always no rise),0.783,0.5,0.0,0.0,0.0,
+Persistence (last change > 0),0.709,0.649,0.381,0.542,0.448,0.685
+Decision Tree (default),0.738,0.602,0.39,0.361,0.375,0.602
+Random Forest (default),0.819,0.689,0.613,0.458,0.524,0.695
+XGBoost (default),0.817,0.674,0.614,0.422,0.5,0.705
+Decision Tree (tuned),0.83,0.687,0.667,0.434,0.526,0.708
+Random Forest (tuned),0.832,0.701,0.661,0.47,0.549,0.723
+XGBoost (tuned),0.832,0.71,0.651,0.494,0.562,0.731
